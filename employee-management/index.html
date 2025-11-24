@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Employee Management System</h1>
+            <p class="subtitle">Manage and track your team members efficiently</p>
+        </header>
+
+        <div class="controls">
+            <div id="search-container"></div>
+            <div class="stats">
+                <span id="total-employees">Total Employees: 0</span>
+            </div>
+        </div>
+
+        <div id="table-container"></div>
+        
+        <div id="pagination-container"></div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Loading employees...</p>
+        </div>
+
+        <div id="error" class="error hidden"></div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
